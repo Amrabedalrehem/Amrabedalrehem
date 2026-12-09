@@ -1,7 +1,12 @@
 <div align="center">
 
-# Hi, I'm Amr Abdulrahim 👋
-### Android Developer • Kotlin & Jetpack Compose • Clean Architecture (MVI / MVVM)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,100:7F52FF&height=170&section=header&text=Amr%20Abdulrahim&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Android%20Developer%20%E2%80%A2%20Kotlin%20%26%20Jetpack%20Compose&descSize=16&descAlignY=62" width="100%" alt="Header Banner" />
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Android+Developer+(Kotlin+%26+Jetpack+Compose);Clean+Architecture+%E2%80%A2+MVI+%E2%80%A2+MVVM;ITI+9-Month+Mobile+Dev+Graduate;Building+Scalable+%26+Offline-First+Apps" alt="Typing SVG" />
+</a>
+
+<br/>
 
 📍 Cairo, Egypt
 
@@ -59,7 +64,7 @@ Android Developer focused on building scalable, offline-first mobile application
 
 | Project | Stack | Highlights |
 | :--- | :--- | :--- |
-| **LinguaQuest** *(ITI Graduation Project)* | `Kotlin` `Compose` `MVI` `Gemini AI` | AI language learning Android app with CameraX object recognition, AI voice roleplay, pronunciation evaluation & offline sync |
+| [**LinguaQuest**](https://github.com/LinguaQuest-AI-Powered/LinguaQuest-Android-App) *(ITI Graduation Project)* | `Kotlin` `Compose` `MVI` `Gemini AI` | AI language learning Android app with CameraX object recognition, AI voice roleplay, pronunciation evaluation & offline sync |
 | [**Weather**](https://github.com/Amrabedalrehem/Weather) | `Kotlin` `MVVM` `Room` `Retrofit` | Location-aware weather app with Google Maps, Room offline cache & WorkManager/AlarmManager alerts |
 | [**Food-Planner-App**](https://github.com/Amrabedalrehem/Food-Planner-App) | `Java` `MVP` `RxJava 3` `Firebase` | Meal discovery & 7-day planner with multi-provider Firebase Auth, Room caching & Firestore sync |
 | [**Product-MVVM**](https://github.com/Amrabedalrehem/Product-MVVM) | `Kotlin` `MVVM` `Android` | Android product catalog showcasing MVVM architecture and reactive state management |
@@ -75,3 +80,5 @@ Android Developer focused on building scalable, offline-first mobile application
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=Amrabedalrehem&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F52FF,100:1F6FEB&height=90&section=footer" width="100%" alt="Footer Wave" />
