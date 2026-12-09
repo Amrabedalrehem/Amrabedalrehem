@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,100:7F52FF&height=170&section=header&text=Amr%20Abdulrahim&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Android%20Developer%20%E2%80%A2%20Kotlin%20%26%20Jetpack%20Compose&descSize=16&descAlignY=62" width="100%" alt="Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,100:7F52FF&height=160&section=header&text=Amr%20Abdulrahim&fontSize=42&fontColor=ffffff" width="100%" alt="Header Banner" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Android+Developer+(Kotlin+%26+Jetpack+Compose);Clean+Architecture+%E2%80%A2+MVI+%E2%80%A2+MVVM;ITI+9-Month+Mobile+Dev+Graduate;Building+Scalable+%26+Offline-First+Apps" alt="Typing SVG" />
