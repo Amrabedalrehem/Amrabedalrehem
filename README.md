@@ -67,7 +67,6 @@ Android Developer focused on building scalable, offline-first mobile application
 | [**LinguaQuest**](https://github.com/LinguaQuest-AI-Powered/LinguaQuest-Android-App) *(ITI Graduation Project)* | `Kotlin` `Compose` `MVI` `Gemini AI` | AI language learning Android app with CameraX object recognition, AI voice roleplay, pronunciation evaluation & offline sync |
 | [**Weather**](https://github.com/Amrabedalrehem/Weather) | `Kotlin` `MVVM` `Room` `Retrofit` | Location-aware weather app with Google Maps, Room offline cache & WorkManager/AlarmManager alerts |
 | [**Food-Planner-App**](https://github.com/Amrabedalrehem/Food-Planner-App) | `Java` `MVP` `RxJava 3` `Firebase` | Meal discovery & 7-day planner with multi-provider Firebase Auth, Room caching & Firestore sync |
-| [**Product-MVVM**](https://github.com/Amrabedalrehem/Product-MVVM) | `Kotlin` `MVVM` `Android` | Android product catalog showcasing MVVM architecture and reactive state management |
 | [**Sports-League-Tracker**](https://github.com/Amrabedalrehem/Sports-League-Tracker) | `Swift` `iOS` | Native iOS app for tracking sports leagues, teams, and fixtures |
 | [**ClientSakani**](https://github.com/Amrabedalrehem/ClientSakani) | `Dart` `Flutter` | Cross-platform mobile client application |
 
