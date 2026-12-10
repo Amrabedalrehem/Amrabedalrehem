@@ -16,7 +16,7 @@
 
 </div>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Animated Divider" />
 
 ### 👨‍💻 About Me
 Android Developer focused on building scalable, offline-first mobile applications with **Kotlin**, **Java**, and **Jetpack Compose**, following **Clean Architecture** (**MVI**, **MVVM**, **MVP**) and **SOLID** principles.
@@ -26,7 +26,7 @@ Android Developer focused on building scalable, offline-first mobile application
 - ⚡ Experienced with **Coroutines & Flow**, **Hilt / Koin**, **Room**, **Retrofit**, **Firebase**, and **Unit & Integration Testing (JUnit, MockK)**
 - 📱 Also built native **iOS (Swift / SwiftUI)** and **Flutter** projects
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Animated Divider" />
 
 ### 🛠️ Tech Stack
 
@@ -58,7 +58,7 @@ Android Developer focused on building scalable, offline-first mobile application
 ![WorkManager](https://img.shields.io/badge/WorkManager-4285F4?style=flat-square)
 ![JUnit & MockK](https://img.shields.io/badge/JUnit%20%26%20MockK-25A162?style=flat-square&logo=junit5&logoColor=white)
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Animated Divider" />
 
 ### 📌 Featured Projects
 
@@ -72,7 +72,7 @@ Android Developer focused on building scalable, offline-first mobile application
 
 > 🎓 **University Graduation Project (100/100 A+):** **Smart Attendance** — Flutter & Bluetooth RFID-integrated attendance tracking system.
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Animated Divider" />
 
 ### 📊 GitHub Activity
 
